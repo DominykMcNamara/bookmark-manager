@@ -1,43 +1,109 @@
-@import "tailwindcss"; 
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+@import "tailwindcss";
+
+@theme {
+  /* Light Mode Colors */
+  --color-neutral-900-lm: #051513;
+  --color-neutral-800-lm: #4c5c59;
+  --color-neutral-500-lm: #899492;
+  --color-neutral-400-lm: #c0cfcb;
+  --color-neutral-300-lm: #dde9e7;
+  --color-neutral-100-lm: #e8f0ef;
+  --color-primary-0-lm: #ffffff;
+
+  /* Dark Mode Colors */
+  --color-neutral-900-dm: #001414;
+  --color-neutral-800-dm: #001f1f;
+  --color-neutral-600-dm: #002e2d;
+  --color-neutral-500-dm: #004241;
+  --color-neutral-400-dm: #004746;
+  --color-neutral-300-dm: #00706e;
+  --color-neutral-100-dm: #b1b9b9;
+  --color-primary-0-dm: #ffffff;
+
+  /* Teal Colors */
+  --color-teal-700: #014745;
+  --color-teal-800: #013c3b;
+
+  /* Red Colors */
+  --color-red-600: #fd4740;
+  --color-red-800: #cb0a04;
+
+  /* Spacing */
+  --spacing-0: 0;
+  --spacing-025: 2px;
+  --spacing-050: 4px;
+  --spacing-075: 6px;
+  --spacing-100: 8px;
+  --spacing-125: 10px;
+  --spacing-150: 12px;
+  --spacing-200: 16px;
+  --spacing-250: 20px;
+  --spacing-300: 24px;
+  --spacing-400: 32px;
+  --spacing-500: 40px;
+  --spacing-600: 48px;
+  --spacing-800: 64px;
+  --spacing-1000: 80px;
+  --spacing-1200: 96px;
+  --spacing-1400: 112px;
+  --spacing-1600: 128px;
+  --spacing-1800: 140px;
+
+  /* Border Radius */
+  --radius-0: 0;
+  --radius-4: 4px;
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-10: 10px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-20: 20px;
+  --radius-24: 24px;
+  --radius-full:999px;
+
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+
+/* Global Styles */
+body {
+  font-family: "Manrope", sans-serif;
+  font-style: normal;
+  color: #02012c;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.semibold {
+  font-weight: 600;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.medium {
+  font-weight: 500;
 }
 
-.card {
-  padding: 2em;
+.bold {
+  font-weight: 700;
 }
 
-.read-the-docs {
-  color: #888;
+.text-preset-1 {
+  font-size: 1.5rem;
+  line-height: 140%;
+}
+
+.text-preset-2 {
+  font-size: 1.25rem;
+  line-height: 120%;
+}
+
+.text-preset-3 {
+  font-size: 1rem;
+  line-height: 130%;
+}
+
+.text-preset-4 {
+  font-size: 0.875rem;
+  line-height: 140%;
+}
+
+.text-preset-4 {
+  font-size: 0.75rem;
+  line-height: 140%;
 }
